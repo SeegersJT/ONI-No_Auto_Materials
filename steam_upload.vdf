@@ -1,0 +1,7 @@
+"workshopitem"
+{
+    "appid"        "457140"
+    "publishedfileid" "YOUR_WORKSHOP_ID_HERE"
+    "contentfolder"  "mod"
+    "changenote"     "Auto build and upload from Git push"
+}
